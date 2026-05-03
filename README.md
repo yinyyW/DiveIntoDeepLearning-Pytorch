@@ -1,2 +1,2 @@
 # DiveIntoDeepLearning-Pytorch
-dive into deeplearning by pytorch
+dive into deep learning by pytorch
